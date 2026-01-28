@@ -6,7 +6,7 @@ export class WebhookEmitterService {
   private readonly logger = new Logger(WebhookEmitterService.name);
   
   // URL del webhook de n8n - se configura cuando creas el workflow en n8n
-  private readonly n8nWebhookUrl = process.env.N8N_WEBHOOK_URL || 'http://localhost:5679/webhook/exam2p-audit-deletion';
+  private readonly n8nWebhookUrl = process.env.N8N_WEBHOOK_URL || 'http://localhost:5679/webhook-test/exam2p-audit-deletion';
 
   async emitDeletionWebhook(auditLog: Exam2PAuditLog): Promise<void> {
     // Solo emitir si la acción es DELETE

@@ -12,7 +12,7 @@ const common_1 = require("@nestjs/common");
 let WebhookEmitterService = WebhookEmitterService_1 = class WebhookEmitterService {
     constructor() {
         this.logger = new common_1.Logger(WebhookEmitterService_1.name);
-        this.n8nWebhookUrl = process.env.N8N_WEBHOOK_URL || 'http://localhost:5679/webhook/exam2p-audit-deletion';
+        this.n8nWebhookUrl = process.env.N8N_WEBHOOK_URL || 'http://localhost:5679/webhook-test/exam2p-audit-deletion';
     }
     async emitDeletionWebhook(auditLog) {
         if (auditLog.exam2p_action !== 'DELETE') {

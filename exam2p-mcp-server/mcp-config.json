@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "exam2p-audit": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "c:\\Users\\HP\\Downloads\\examen\\exam2p-mcp-server"
+    }
+  }
+}
